@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lensline">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B2F73"/>
+      <stop offset="1" stop-color="#138C9E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#lg)"/>
+  <path d="M14 2h36v20a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z" fill="#000"/>
+  <circle cx="32" cy="7.5" r="2.2" fill="#2e2e2e"/>
+  <rect x="19" y="13" width="18" height="3.2" rx="1.6" fill="#fff" fill-opacity=".38"/>
+  <rect x="19" y="19.5" width="25" height="3.2" rx="1.6" fill="#FFD60A"/>
+  <path d="M22 44c6 6 14 6 20 0" stroke="#fff" stroke-opacity=".9" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+  <circle cx="24" cy="38" r="2.6" fill="#fff"/>
+  <circle cx="40" cy="38" r="2.6" fill="#fff"/>
+</svg>

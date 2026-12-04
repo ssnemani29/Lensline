@@ -3,6 +3,8 @@
 A teleprompter for the Mac notch. The script sits under the camera and follows your voice.
 Native Swift/SwiftUI/AppKit. macOS 14 or later. No accounts, no network, no paywall.
 
+**Download and setup guide:** https://ssnemani29.github.io/Lensline/
+
 ## Build and run
 
 ```bash
