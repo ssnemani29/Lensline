@@ -1,0 +1,672 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		035A8C2A11963F981DEFBAB6 /* CameraMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A2ADCACDADB90310020836 /* CameraMonitor.swift */; };
+		0C50B9B4095F25FFAB3BABF4 /* LenslineIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4C057962336F214EC7DB70 /* LenslineIntents.swift */; };
+		28BEB5F1B05A8E1D3101C588 /* SpeechStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B42C87985BA5C3E3E4A178 /* SpeechStream.swift */; };
+		293F60AFDEB60DB2AF9D6251 /* VoiceInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A39A0D27849CB471E39DC2B /* VoiceInput.swift */; };
+		38696978BBF043D232FAB263 /* PresentationBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D5733233C80AE84D2678B7 /* PresentationBridge.swift */; };
+		3E23134D6D3E847F592DBD2B /* PrompterTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213437AC0FDE59F92C8E8A0F /* PrompterTextView.swift */; };
+		439E1AA83039110548F08782 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31073E587BD379B715FA9A9C /* Prefs.swift */; };
+		456F358AE7C319B51C7FD045 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A584F11C127094F0EA847B /* LibraryView.swift */; };
+		4C90E326FCB1778A3EC1A600 /* PrompterPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38A1450064F5893F9D7CFC8F /* PrompterPanel.swift */; };
+		4E5F62A1CF11F21276012973 /* NotchGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312A7333AD4541779C09F56A /* NotchGeometry.swift */; };
+		5F142B460C0F99CE4F4A4855 /* ScriptImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 852A86F24265DC4B6907D632 /* ScriptImporter.swift */; };
+		7175B87E19360B42C64349AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0E5B40CF07250C5FF10BD692 /* Assets.xcassets */; };
+		7386EEC4A303BA5179076890 /* ScriptEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3770893A0A5BBEB90B73252 /* ScriptEditorView.swift */; };
+		7815749FE43DB6C1F639E0E2 /* HotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476835BF4E3B2584E1E748D2 /* HotKeys.swift */; };
+		895B12D1E8E1D38970F7B779 /* ScriptMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D06386FAF04A61E98DBD19D /* ScriptMatcher.swift */; };
+		965DF4CA575AC70E39CE8B7B /* PolishReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439DA248D0E7D938AFCFDD6F /* PolishReviewView.swift */; };
+		9E04A4993FA31599C049F2F6 /* ScriptMatcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB06F185B6C921C2779351C /* ScriptMatcherTests.swift */; };
+		B8C011038562C0FDB36539E4 /* TextTokenizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C91E6315E00C8F2517E055 /* TextTokenizer.swift */; };
+		C0E217EE46324521195F3FDD /* FramingMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8FC5EEACD5522EE4D323C8 /* FramingMonitor.swift */; };
+		C37FA16B09C81DA093147166 /* RehearsalCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB7BEBA7846E5B7186C919B5 /* RehearsalCoach.swift */; };
+		CAFF67156452651139477D84 /* PrompterController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DEF1ACE392CF639642E0B0F /* PrompterController.swift */; };
+		CE3C93A3C74AB6BFD1AFB1C3 /* MagicPolish.swift in Sources */ = {isa = PBXBuildFile; fileRef = B079B417E5ACB3749C831BFB /* MagicPolish.swift */; };
+		D86F1282BA77C4310DE659DF /* ScriptStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 764299F9FA5498C999A892DD /* ScriptStore.swift */; };
+		DE09375E5F5137B0F2708A15 /* LenslineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08DEBDAF7FB9709C1D459A0F /* LenslineApp.swift */; };
+		EA585C054B30CA64F51891EA /* Memorize.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3B46CC8E52509F03061698A /* Memorize.swift */; };
+		ECBA7DA6457BED10808352DA /* PrompterRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9FD78971A55D8E872A9211C /* PrompterRootView.swift */; };
+		ED1F8D264B95EFACB74CAB14 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01DC58002FF9E05B3290C76 /* AppModel.swift */; };
+		F269E2E29D97C22EA75EB0B0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 317EE2F56B8503BB4D17AB23 /* OnboardingView.swift */; };
+		F9E920D9A7A35814F9808B5E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330392AA31ABEEF260CEFDD9 /* SettingsView.swift */; };
+		FDEBFED7B26BFBDCF9E5C630 /* Script.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C29AB0B4B5EC0B7C8CD558A /* Script.swift */; };
+		FEDA131E5402BA9EDBCC57FC /* CaptionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00F01F912E708D663C72530D /* CaptionEngine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		351F5FEC3F6401E7A01F85B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E44BD0E7BBACA062630799E1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8590E0E99476B31CD21D50DC;
+			remoteInfo = Lensline;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00F01F912E708D663C72530D /* CaptionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionEngine.swift; sourceTree = "<group>"; };
+		08DEBDAF7FB9709C1D459A0F /* LenslineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LenslineApp.swift; sourceTree = "<group>"; };
+		0A39A0D27849CB471E39DC2B /* VoiceInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceInput.swift; sourceTree = "<group>"; };
+		0E5B40CF07250C5FF10BD692 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20C91E6315E00C8F2517E055 /* TextTokenizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextTokenizer.swift; sourceTree = "<group>"; };
+		213437AC0FDE59F92C8E8A0F /* PrompterTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrompterTextView.swift; sourceTree = "<group>"; };
+		2A4C057962336F214EC7DB70 /* LenslineIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LenslineIntents.swift; sourceTree = "<group>"; };
+		31073E587BD379B715FA9A9C /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
+		312A7333AD4541779C09F56A /* NotchGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchGeometry.swift; sourceTree = "<group>"; };
+		317EE2F56B8503BB4D17AB23 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		330392AA31ABEEF260CEFDD9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		38A1450064F5893F9D7CFC8F /* PrompterPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrompterPanel.swift; sourceTree = "<group>"; };
+		3DEF1ACE392CF639642E0B0F /* PrompterController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrompterController.swift; sourceTree = "<group>"; };
+		41B6BB001557E93B682F1714 /* LenslineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LenslineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		439DA248D0E7D938AFCFDD6F /* PolishReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolishReviewView.swift; sourceTree = "<group>"; };
+		476835BF4E3B2584E1E748D2 /* HotKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeys.swift; sourceTree = "<group>"; };
+		47A2ADCACDADB90310020836 /* CameraMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraMonitor.swift; sourceTree = "<group>"; };
+		5D06386FAF04A61E98DBD19D /* ScriptMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptMatcher.swift; sourceTree = "<group>"; };
+		764299F9FA5498C999A892DD /* ScriptStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptStore.swift; sourceTree = "<group>"; };
+		7DB06F185B6C921C2779351C /* ScriptMatcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptMatcherTests.swift; sourceTree = "<group>"; };
+		852A86F24265DC4B6907D632 /* ScriptImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptImporter.swift; sourceTree = "<group>"; };
+		8A8FC5EEACD5522EE4D323C8 /* FramingMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FramingMonitor.swift; sourceTree = "<group>"; };
+		959A7429B4890B5895BF7479 /* Lensline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lensline.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C29AB0B4B5EC0B7C8CD558A /* Script.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Script.swift; sourceTree = "<group>"; };
+		A01DC58002FF9E05B3290C76 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		B079B417E5ACB3749C831BFB /* MagicPolish.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MagicPolish.swift; sourceTree = "<group>"; };
+		B3B46CC8E52509F03061698A /* Memorize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Memorize.swift; sourceTree = "<group>"; };
+		C2B42C87985BA5C3E3E4A178 /* SpeechStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechStream.swift; sourceTree = "<group>"; };
+		C9D5733233C80AE84D2678B7 /* PresentationBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresentationBridge.swift; sourceTree = "<group>"; };
+		CB7BEBA7846E5B7186C919B5 /* RehearsalCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RehearsalCoach.swift; sourceTree = "<group>"; };
+		E9C4DA9D109B5AFB6E220C06 /* Lensline.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Lensline.entitlements; sourceTree = "<group>"; };
+		E9FD78971A55D8E872A9211C /* PrompterRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrompterRootView.swift; sourceTree = "<group>"; };
+		F1A584F11C127094F0EA847B /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		F3770893A0A5BBEB90B73252 /* ScriptEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptEditorView.swift; sourceTree = "<group>"; };
+		F99FFB8C0012E2C2F16957D3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		016A8C5F52783E87781C5DAC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0E5B40CF07250C5FF10BD692 /* Assets.xcassets */,
+				F99FFB8C0012E2C2F16957D3 /* Info.plist */,
+				E9C4DA9D109B5AFB6E220C06 /* Lensline.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		07F688434C2C599F049BDC44 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				31073E587BD379B715FA9A9C /* Prefs.swift */,
+				9C29AB0B4B5EC0B7C8CD558A /* Script.swift */,
+				764299F9FA5498C999A892DD /* ScriptStore.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		1F2DBC306B77AED5D0AB5ADD /* Prompter */ = {
+			isa = PBXGroup;
+			children = (
+				312A7333AD4541779C09F56A /* NotchGeometry.swift */,
+				3DEF1ACE392CF639642E0B0F /* PrompterController.swift */,
+				38A1450064F5893F9D7CFC8F /* PrompterPanel.swift */,
+				E9FD78971A55D8E872A9211C /* PrompterRootView.swift */,
+				213437AC0FDE59F92C8E8A0F /* PrompterTextView.swift */,
+			);
+			path = Prompter;
+			sourceTree = "<group>";
+		};
+		27B3FD55273C0C3419B759E8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				959A7429B4890B5895BF7479 /* Lensline.app */,
+				41B6BB001557E93B682F1714 /* LenslineTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		766B9035632853666403F9E0 /* Rehearsal */ = {
+			isa = PBXGroup;
+			children = (
+				8A8FC5EEACD5522EE4D323C8 /* FramingMonitor.swift */,
+				CB7BEBA7846E5B7186C919B5 /* RehearsalCoach.swift */,
+			);
+			path = Rehearsal;
+			sourceTree = "<group>";
+		};
+		8CD1DE8C8CF1381A6408E203 /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				852A86F24265DC4B6907D632 /* ScriptImporter.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		9B43F2B748E246E72F7D008A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				317EE2F56B8503BB4D17AB23 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		9D1412023C433E90C6AC996A /* Lensline */ = {
+			isa = PBXGroup;
+			children = (
+				FF142EB5AB6CE1B29CB8EF11 /* App */,
+				9D745A3BC6BEADDE026BF044 /* Captions */,
+				F029A343B4ECDCCEC089BE7D /* Editor */,
+				FDE534B4D94D504F955DE59A /* Hotkeys */,
+				8CD1DE8C8CF1381A6408E203 /* Import */,
+				FB40222F82ADAA6F8BDFF1C7 /* Intents */,
+				EB5A0121898FEF690A06F4F9 /* Memorize */,
+				07F688434C2C599F049BDC44 /* Model */,
+				9B43F2B748E246E72F7D008A /* Onboarding */,
+				A3D1F4964ED7ACC0749B3B4A /* Polish */,
+				1F2DBC306B77AED5D0AB5ADD /* Prompter */,
+				766B9035632853666403F9E0 /* Rehearsal */,
+				016A8C5F52783E87781C5DAC /* Resources */,
+				E9ADE515EFA3DB1A4983D63F /* Settings */,
+				CB8B06FC92303B85EFE4E9D5 /* Slides */,
+				D4498013470014AB3B847B39 /* System */,
+				D0D0A155D4884DC7EF59BD8D /* Voice */,
+			);
+			path = Lensline;
+			sourceTree = "<group>";
+		};
+		9D745A3BC6BEADDE026BF044 /* Captions */ = {
+			isa = PBXGroup;
+			children = (
+				00F01F912E708D663C72530D /* CaptionEngine.swift */,
+			);
+			path = Captions;
+			sourceTree = "<group>";
+		};
+		A12942EBB2B5210F9186E9C1 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				7DB06F185B6C921C2779351C /* ScriptMatcherTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		A3D1F4964ED7ACC0749B3B4A /* Polish */ = {
+			isa = PBXGroup;
+			children = (
+				B079B417E5ACB3749C831BFB /* MagicPolish.swift */,
+				439DA248D0E7D938AFCFDD6F /* PolishReviewView.swift */,
+			);
+			path = Polish;
+			sourceTree = "<group>";
+		};
+		A4409295BA0E7BF0F543AA72 = {
+			isa = PBXGroup;
+			children = (
+				9D1412023C433E90C6AC996A /* Lensline */,
+				A12942EBB2B5210F9186E9C1 /* Tests */,
+				27B3FD55273C0C3419B759E8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CB8B06FC92303B85EFE4E9D5 /* Slides */ = {
+			isa = PBXGroup;
+			children = (
+				C9D5733233C80AE84D2678B7 /* PresentationBridge.swift */,
+			);
+			path = Slides;
+			sourceTree = "<group>";
+		};
+		D0D0A155D4884DC7EF59BD8D /* Voice */ = {
+			isa = PBXGroup;
+			children = (
+				5D06386FAF04A61E98DBD19D /* ScriptMatcher.swift */,
+				C2B42C87985BA5C3E3E4A178 /* SpeechStream.swift */,
+				20C91E6315E00C8F2517E055 /* TextTokenizer.swift */,
+				0A39A0D27849CB471E39DC2B /* VoiceInput.swift */,
+			);
+			path = Voice;
+			sourceTree = "<group>";
+		};
+		D4498013470014AB3B847B39 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				47A2ADCACDADB90310020836 /* CameraMonitor.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		E9ADE515EFA3DB1A4983D63F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				330392AA31ABEEF260CEFDD9 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		EB5A0121898FEF690A06F4F9 /* Memorize */ = {
+			isa = PBXGroup;
+			children = (
+				B3B46CC8E52509F03061698A /* Memorize.swift */,
+			);
+			path = Memorize;
+			sourceTree = "<group>";
+		};
+		F029A343B4ECDCCEC089BE7D /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				F1A584F11C127094F0EA847B /* LibraryView.swift */,
+				F3770893A0A5BBEB90B73252 /* ScriptEditorView.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		FB40222F82ADAA6F8BDFF1C7 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				2A4C057962336F214EC7DB70 /* LenslineIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		FDE534B4D94D504F955DE59A /* Hotkeys */ = {
+			isa = PBXGroup;
+			children = (
+				476835BF4E3B2584E1E748D2 /* HotKeys.swift */,
+			);
+			path = Hotkeys;
+			sourceTree = "<group>";
+		};
+		FF142EB5AB6CE1B29CB8EF11 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A01DC58002FF9E05B3290C76 /* AppModel.swift */,
+				08DEBDAF7FB9709C1D459A0F /* LenslineApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26F9A0D910E2E1C582E84DD8 /* LenslineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5DFF8A6558D8AEE7349466E /* Build configuration list for PBXNativeTarget "LenslineTests" */;
+			buildPhases = (
+				0538C9C37EEA7209E0EB4BEB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C1119705219C9D32878685AB /* PBXTargetDependency */,
+			);
+			name = LenslineTests;
+			packageProductDependencies = (
+			);
+			productName = LenslineTests;
+			productReference = 41B6BB001557E93B682F1714 /* LenslineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8590E0E99476B31CD21D50DC /* Lensline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C94E82B48AA811C4882F16FE /* Build configuration list for PBXNativeTarget "Lensline" */;
+			buildPhases = (
+				6A488B5EBDF78B39F19C79EC /* Sources */,
+				8947EF09A497F2A5EDA5FC81 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lensline;
+			packageProductDependencies = (
+			);
+			productName = Lensline;
+			productReference = 959A7429B4890B5895BF7479 /* Lensline.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E44BD0E7BBACA062630799E1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					26F9A0D910E2E1C582E84DD8 = {
+						ProvisioningStyle = Manual;
+					};
+					8590E0E99476B31CD21D50DC = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = E5C278A51799840305D9423E /* Build configuration list for PBXProject "Lensline" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A4409295BA0E7BF0F543AA72;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 27B3FD55273C0C3419B759E8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8590E0E99476B31CD21D50DC /* Lensline */,
+				26F9A0D910E2E1C582E84DD8 /* LenslineTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8947EF09A497F2A5EDA5FC81 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7175B87E19360B42C64349AD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0538C9C37EEA7209E0EB4BEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E04A4993FA31599C049F2F6 /* ScriptMatcherTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A488B5EBDF78B39F19C79EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED1F8D264B95EFACB74CAB14 /* AppModel.swift in Sources */,
+				035A8C2A11963F981DEFBAB6 /* CameraMonitor.swift in Sources */,
+				FEDA131E5402BA9EDBCC57FC /* CaptionEngine.swift in Sources */,
+				C0E217EE46324521195F3FDD /* FramingMonitor.swift in Sources */,
+				7815749FE43DB6C1F639E0E2 /* HotKeys.swift in Sources */,
+				DE09375E5F5137B0F2708A15 /* LenslineApp.swift in Sources */,
+				0C50B9B4095F25FFAB3BABF4 /* LenslineIntents.swift in Sources */,
+				456F358AE7C319B51C7FD045 /* LibraryView.swift in Sources */,
+				CE3C93A3C74AB6BFD1AFB1C3 /* MagicPolish.swift in Sources */,
+				EA585C054B30CA64F51891EA /* Memorize.swift in Sources */,
+				4E5F62A1CF11F21276012973 /* NotchGeometry.swift in Sources */,
+				F269E2E29D97C22EA75EB0B0 /* OnboardingView.swift in Sources */,
+				965DF4CA575AC70E39CE8B7B /* PolishReviewView.swift in Sources */,
+				439E1AA83039110548F08782 /* Prefs.swift in Sources */,
+				38696978BBF043D232FAB263 /* PresentationBridge.swift in Sources */,
+				CAFF67156452651139477D84 /* PrompterController.swift in Sources */,
+				4C90E326FCB1778A3EC1A600 /* PrompterPanel.swift in Sources */,
+				ECBA7DA6457BED10808352DA /* PrompterRootView.swift in Sources */,
+				3E23134D6D3E847F592DBD2B /* PrompterTextView.swift in Sources */,
+				C37FA16B09C81DA093147166 /* RehearsalCoach.swift in Sources */,
+				FDEBFED7B26BFBDCF9E5C630 /* Script.swift in Sources */,
+				7386EEC4A303BA5179076890 /* ScriptEditorView.swift in Sources */,
+				5F142B460C0F99CE4F4A4855 /* ScriptImporter.swift in Sources */,
+				895B12D1E8E1D38970F7B779 /* ScriptMatcher.swift in Sources */,
+				D86F1282BA77C4310DE659DF /* ScriptStore.swift in Sources */,
+				F9E920D9A7A35814F9808B5E /* SettingsView.swift in Sources */,
+				28BEB5F1B05A8E1D3101C588 /* SpeechStream.swift in Sources */,
+				B8C011038562C0FDB36539E4 /* TextTokenizer.swift in Sources */,
+				293F60AFDEB60DB2AF9D6251 /* VoiceInput.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C1119705219C9D32878685AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8590E0E99476B31CD21D50DC /* Lensline */;
+			targetProxy = 351F5FEC3F6401E7A01F85B7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02411B49315A32CBA36F5E03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		38204062A32368F6F2FE1909 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lensline.LenslineTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lensline.app/Contents/MacOS/Lensline";
+			};
+			name = Release;
+		};
+		3D3C2831042FB3DFA04C4261 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Lensline/Resources/Lensline.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lensline/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lensline.Lensline;
+				PRODUCT_NAME = Lensline;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		7B82D41B708FF2FDA7E72003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lensline.LenslineTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lensline.app/Contents/MacOS/Lensline";
+			};
+			name = Debug;
+		};
+		9B5CD222719ECD1818D0DA5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AA4EC98C252D87E67F02573B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Lensline/Resources/Lensline.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lensline/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lensline.Lensline;
+				PRODUCT_NAME = Lensline;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C94E82B48AA811C4882F16FE /* Build configuration list for PBXNativeTarget "Lensline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D3C2831042FB3DFA04C4261 /* Debug */,
+				AA4EC98C252D87E67F02573B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5C278A51799840305D9423E /* Build configuration list for PBXProject "Lensline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9B5CD222719ECD1818D0DA5C /* Debug */,
+				02411B49315A32CBA36F5E03 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F5DFF8A6558D8AEE7349466E /* Build configuration list for PBXNativeTarget "LenslineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B82D41B708FF2FDA7E72003 /* Debug */,
+				38204062A32368F6F2FE1909 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E44BD0E7BBACA062630799E1 /* Project object */;
+}
